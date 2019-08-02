@@ -19,6 +19,8 @@ I implement a pairwise scatter plot on iris data set, I downloaded Irish data se
 
 ![](https://github.com/goguntimehin/Python-DeepLearning/blob/master/Documentation/Ques2.screenshot.PNG)
 
+![](https://github.com/goguntimehin/Python-DeepLearning/blob/master/Documentation/Ques3.screenshot.PNG)
+
 
 
 
